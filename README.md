@@ -81,7 +81,15 @@ Recently, I've been working on stability-plasticity problem and unknown detectio
 <li>🧠 Built an extensible agent runtime with STT/LLM/TTS integration, MCP tool calling, authorization policies, and human-in-the-loop approvals</li>
 <li>🔗 Developed a multi-host architecture spanning Python orchestration, Rust-based secure connectivity, TypeScript tool servers, and Go monitoring</li>
 <li>🖥️ Integrated a Flutter desktop interface with support for local/cloud models and experimental Jetson–laptop deployment</li>
-<li>🚀 Released <code>v0.5.0-unstable</code> under <a href="https://github.com/Trisoma">TRISOMA</a>, welcoming open-source contributors to help advance agentic automation and device orchestration</li>
+</ul>
+</td>
+<td>
+<h4 align="center">⚽ <a href="https://github.com/JaimeFine/PitchRoom">PitchRoom</a></h4>
+<p>A Vue, TypeScript, Spring Boot, and PostgreSQL application for football analytics, pre-match prediction, and virtual-points replay using historical match data.</p>
+<ul>
+<li>🎨 Designed and built a responsive football dashboard with interactive shot maps, cumulative xG charts, and match comparisons</li>
+<li>📊 Integrated an Elo and goal-scoring model that estimates win, draw, and loss probabilities, with evaluation on held-out matches</li>
+<li>🔁 Built a replay workflow that saves picks, locks them at simulated kickoff, and settles virtual points when the historical score is revealed</li>
 </ul>
 </td>
 </tr>
@@ -212,7 +220,7 @@ Started computer science learning
 </p>
 
 <p align="center">
-  <sub>© JaimeFine — Last manually updated: 2026/12/3</sub>
+  <sub>© JaimeFine — Last manually updated: 2026/12/13</sub>
 </p>
 
 <!--
